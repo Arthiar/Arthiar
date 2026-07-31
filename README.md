@@ -42,12 +42,18 @@ Most of my production work is on internal Bosch systems and isn't public. I'm cu
 
 ---
 
-## 🔐 Featured Project
+## 🔐📌 Featured Project
+
+### [Azure Databricks Formula 1 Lakehouse](https://github.com/Arthiar/Azure_Databricks_Formula1)
+End-to-end lakehouse on Azure Databricks. Raw CSVs from Azure Data Lake move through Bronze, Silver and Gold into a star schema of dimension and fact tables. The full pipeline runs as an orchestrated Databricks job with 17 tasks and defined task dependencies.
+**Built with:** PySpark · Delta Lake · Unity Catalog · ADLS Gen2 · Databricks SQL
+
+### [German Energy Transition Incremental Lakehouse](https://github.com/Arthiar/German_Energy_Transition_Incremental_Lakehouse_Project)
+Incremental pipeline for German electricity data. Hourly CSV files are processed month by month, so a failed run can be restarted without reprocessing everything. Produces three gold tables: daily load actual vs forecast, daily solar and wind generation, and renewable share.
+**Built with:** PySpark · Delta Lake · Unity Catalog · Databricks
 
 ### [Data Mining with GDPR Compliance in E-Learning](https://github.com/Arthiar/Data_mining_with_GDPR_compliance_in_E_learning)
-
 Privacy-aware learning analytics on Moodle data using REST API export, salted SHA-256 pseudonymization, anonymised analysis, and reporting. Built as the foundation for my Master's thesis.
-
 **Built with:** Python · pandas · NumPy · Matplotlib · Moodle REST API
 
 ---
