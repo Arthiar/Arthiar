@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Arti 👋
+# Hi, I'm Arthi 👋
 
 ### Data Engineering · Azure Databricks · PySpark · Privacy-Aware Analytics
 
